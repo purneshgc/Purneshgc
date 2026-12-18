@@ -1,107 +1,58 @@
-## Hi there 👋
+# Hi, I'm Purnesh 👋
 
-# 💫 About Me:
+**Aspiring SOC Analyst | Blue Team | AI & ML Engineering student**
 
-Hi, I'm **Purnesh GC** 👋
+I'm building a career in defensive cybersecurity. I learn by doing hands-on labs, writing up what I learn, and connecting it to my AI/ML background so I can detect threats faster and smarter.
 
-I'm a **Artificial Intelligence & Machine Learning** graduate with a growing passion for **Cybersecurity**, **Ethical Hacking**, and **Artificial Intelligence**.
-
-I enjoy solving real-world problems through AI while also exploring how systems can be secured through penetration testing, vulnerability assessment, and security analysis. My experience includes building machine learning projects, developing AI-powered applications, and performing hands-on cybersecurity labs using Kali Linux and vulnerable virtual machines.
-
-Currently, I'm expanding my skills in **Security Operation Center (SOC)**, **Information Technology**, and **Cloud Technologies**, while actively seeking opportunities in **Cybersecurity**, **AI/ML**, **Software Engineering**, and **Security Engineering**.
+📍 Bengaluru, India &nbsp;|&nbsp; 🌐 [Portfolio / Writeups]([https://purneshgc.github.io/]) &nbsp;|&nbsp; 💼 [LinkedIn]([www.linkedin.com/in/purneshgc]) &nbsp;|&nbsp; ✉️ purneshgc@gmail.com
 
 ---
 
-## 🌐 Socials:
+## 🛡️ What I'm focused on
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/purneshgc)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:purneshgc@gmail.com)
+- **Security Operations (SOC L1):** alert triage, escalation and incident reporting
+- **Detection & monitoring:** SIEM, EDR, network and web attack detection
+- **Threat analysis:** phishing investigation, threat frameworks and indicators of compromise
+- **Log and packet analysis:** finding the signal in noisy data
 
+## 📚 What I've been learning
 
-# 📌 Featured Projects
+I'm working through the TryHackMe SOC Level 1 path and publishing a writeup for every room, grouped by core module on my site.
 
-🔹 MHZ_C1F VulnHub Penetration Testing Lab 
+| Module | Topics covered |
+|---|---|
+| Blue Team Introduction | SOC roles, the junior analyst's place in the team, humans and systems as attack vectors |
+| SOC Team Internals | Alert triage, alert reporting, workbooks and lookups, SOC metrics |
+| Core SOC Solutions | EDR, Splunk, Elastic Stack, SOAR |
+| Cyber Defence Frameworks | Pyramid of Pain, Cyber Kill Chain, Unified Kill Chain, MITRE ATT&CK |
+| Phishing Analysis | Email headers, phishing tools and analysis, SPF/DKIM/DMARC, phishing investigation challenges |
+| Network Traffic Analysis | Network traffic basics, Wireshark packet operations and traffic analysis |
+| Network Security Monitoring | Network security, discovery detection, data exfiltration, MITM detection, Snort |
+| Web Security Monitoring | Web security essentials, detecting web attacks, web shells and DDoS |
+| Log Analysis | Log fundamentals, log operations, analysis with CyberChef, Sigma and YARA |
 
-🔹 Brain Tumor Detection using CNN (TensorFlow)
+More modules (Windows, Linux, malware concepts, threat intel tools, SIEM triage and capstone challenges) are on the way. 🚧
 
-🔹 CDAV - Calibration Data Analysis & Visualization Tool
+## 🧰 Tools & skills
 
-🔹 VulnHub Penetration Testing Labs
+**Monitoring & detection:** Splunk · Elastic Stack (KQL) · EDR consoles · Snort
+**Network analysis:** Wireshark · packet and PCAP analysis · Nmap detection
+**Phishing & malware triage:** PhishTool · header analysis · sandboxing · VirusTotal
+**Threat intelligence & frameworks:** MITRE ATT&CK · Cyber Kill Chain · Pyramid of Pain · Sigma · YARA
+**Other:** CyberChef · regex · Linux command line · Python · Git
 
-🔹 Fire Type Classification using MODIS Satellite Data
+## 🤖 Why an AI & ML degree helps in cybersecurity
 
-🔹 Superstore Sales Analysis (Power BI)
+Security teams drown in alerts and logs. My AI/ML background helps me approach those problems differently:
 
----
-
-# 💻 Tech Stack
-
-### 🔐 Cybersecurity
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Nmap](https://img.shields.io/badge/Nmap-00457C?style=flat)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat&logo=owasp&logoColor=white)
-![Nikto](https://img.shields.io/badge/Nikto-2E8B57?style=flat)
-![Hydra](https://img.shields.io/badge/Hydra-8B0000?style=flat)
-![John the Ripper](https://img.shields.io/badge/John_The_Ripper-555555?style=flat)
-![Gobuster](https://img.shields.io/badge/Gobuster-4B0082?style=flat)
-![SQLMap](https://img.shields.io/badge/SQLMap-CC0000?style=flat)
-![Searchsploit](https://img.shields.io/badge/Searchsploit-222222?style=flat)
-![Steghide](https://img.shields.io/badge/Steghide-006400?style=flat)
-
-
-### 👨‍💻 Programming Languages
-
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
-
-### 🤖 Artificial Intelligence & Machine Learning
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat&logo=Keras&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black)
+- **Smarter detection:** I understand how anomaly detection and classification models can spot unusual behaviour, such as odd login patterns, beaconing or data exfiltration, that fixed rules can miss.
+- **Cutting alert fatigue:** I know how to think about false positives and false negatives, precision and recall, and how to tune detections to reduce noise without missing real threats.
+- **Working with data at scale:** logs, packet captures and telemetry are data problems. My training in Python, statistics and data analysis helps me clean, explore and find patterns in them.
+- **Automation:** I can script repetitive triage work and enrich alerts, which fits naturally with SOAR and playbook-based workflows.
+- **Understanding AI risks:** I know how models can be attacked or misled (adversarial inputs, data poisoning, model abuse), and how attackers use AI for convincing phishing and deepfakes.
+- **Explaining uncertainty:** I'm used to judging model confidence and evidence, which supports good analyst decisions and clear incident reports.
 
 
-### ☁️ Cloud & Databases
+## 🤝 Let's connect
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white)
-
-
-
-### 🎨 Design
-
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white)
-![Affinity Designer](https://img.shields.io/badge/Affinity_Designer-1B72BE?style=flat&logo=affinity-designer&logoColor=white)
-![Affinity Photo](https://img.shields.io/badge/Affinity_Photo-7E4DD2?style=flat&logo=affinity-photo&logoColor=white)
-![Framer](https://img.shields.io/badge/Framer-black?style=flat&logo=framer&logoColor=blue)
-
-
-### ⚙️ Development Tools
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github_actions-%232671E5.svg?style=flat&logo=githubactions&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=Cloudflare&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white)
-
-
-## 🚀 Current Focus
-
-- Security Operation Center (SOC)
-- Network Security
-- Information Technology
-- Cloud Security
-- Artificial Intelligence & Machine Learning
-
+I'm always happy to talk about blue team work, detection engineering and using AI/ML for security. Reach out via [LinkedIn]([www.linkedin.com/in/purneshgc]) or [email](mailto:[purneshgc@gmail.com]).
