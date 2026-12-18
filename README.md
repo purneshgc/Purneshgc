@@ -4,7 +4,7 @@
 
 I'm building a career in defensive cybersecurity. I learn by doing hands-on labs, writing up what I learn, and connecting it to my AI/ML background so I can detect threats faster and smarter.
 
-📍 Bengaluru, India &nbsp;|&nbsp; 🌐 https://purneshgc.github.io/ &nbsp;|&nbsp; 💼 www.linkedin.com/in/purneshgc &nbsp;|&nbsp; ✉️ purneshgc@gmail.com
+📍 Bengaluru, India &nbsp;|&nbsp; 🌐 [Portfolio / Writeups](https://purneshgc.github.io/) &nbsp;|&nbsp; 💼 [LinkedIn](www.linkedin.com/in/purneshgc) &nbsp;|&nbsp; ✉️ purneshgc@gmail.com
 
 ---
 
@@ -52,7 +52,3 @@ Security teams drown in alerts and logs. My AI/ML background helps me approach t
 - **Understanding AI risks:** I know how models can be attacked or misled (adversarial inputs, data poisoning, model abuse), and how attackers use AI for convincing phishing and deepfakes.
 - **Explaining uncertainty:** I'm used to judging model confidence and evidence, which supports good analyst decisions and clear incident reports.
 
-
-## 🤝 Let's connect
-
-I'm always happy to talk about blue team work, detection engineering and using AI/ML for security. Reach out via [LinkedIn]([www.linkedin.com/in/purneshgc]) or [email](mailto:[purneshgc@gmail.com]).
