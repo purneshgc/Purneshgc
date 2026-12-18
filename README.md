@@ -1,6 +1,6 @@
 # Hi, I'm Purnesh 👋
 
-**Aspiring SOC Analyst | Blue Team | AI & ML Engineering student**
+**Aspiring SOC Analyst | Blue Team | B.E. Graduate AI & ML **
 
 I'm building a career in defensive cybersecurity. I learn by doing hands-on labs, writing up what I learn, and connecting it to my AI/ML background so I can detect threats faster and smarter.
 
