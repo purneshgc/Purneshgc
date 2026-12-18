@@ -4,7 +4,7 @@
 
 I'm building a career in defensive cybersecurity. I learn by doing hands-on labs, writing up what I learn, and connecting it to my AI/ML background so I can detect threats faster and smarter.
 
-📍 Bengaluru, India &nbsp;|&nbsp; 🌐 [Portfolio / Writeups](https://purneshgc.github.io/) &nbsp;|&nbsp; 💼 [LinkedIn](www.linkedin.com/in/purneshgc) &nbsp;|&nbsp; ✉️ purneshgc@gmail.com
+📍 Bengaluru, India &nbsp;|&nbsp; 🌐 [Portfolio / Writeups](https://purneshgc.github.io/) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/purneshgc) &nbsp;|&nbsp; ✉️ purneshgc@gmail.com
 
 ---
 
